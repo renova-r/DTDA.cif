@@ -28,13 +28,11 @@ DTDAcif(x, u, v, comp.event, method = c("indep", "dep"), boot = F,
 }
 \value{
 A list containing:
-\itemize{
  \item{method: }{The method used to compute the estimator.}
  \item{biasf: }{The biasing function which reports the sampling probability for each Xi.}
  \item{cif.mas: }{The mass attached to each (Xi,Zi). The cumsum of cif.mas for Zi=j is the estimator of the j-th cumulative incidence function.}
  \item{data: }{The data corresponding to (X,Z) ordered with respect to X within each Z-value.}
  \item{sd.boot: }{The bootstrap standard deviation.}
-}
 }
 \description{
 This function computes a nonparametric estimator of the cumulative incidences of competing risks under double truncation. The estimator generalizes the Efron-Petrosian NPMLE (Non-Parametric Maximun Likelihood Estimator) to the competing risks setting.
